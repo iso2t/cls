@@ -1,0 +1,8 @@
+using std::console;
+using std::system;
+
+pub fn<int> main() {
+  std::clear();
+
+  return 0;
+}
